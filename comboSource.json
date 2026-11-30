@@ -342,7 +342,8 @@
                 0.827487
               ],
               "offsetY": 1.2,
-              "bulletPrefabUnresolved": "CAB-dcafb8b493098a28cc7f521c1543bb49:-4569439110252185982",
+              "bulletPrefab": "Bullet_103_Attack_1",
+              "bulletPrefabRef": "CAB-dcafb8b493098a28cc7f521c1543bb49:-4569439110252185982",
               "scatterRadius": 0.1,
               "range": 5
             },
@@ -362,7 +363,8 @@
                 0.835385
               ],
               "offsetY": 1.2,
-              "bulletPrefabUnresolved": "CAB-dcafb8b493098a28cc7f521c1543bb49:-4569439110252185982",
+              "bulletPrefab": "Bullet_103_Attack_1",
+              "bulletPrefabRef": "CAB-dcafb8b493098a28cc7f521c1543bb49:-4569439110252185982",
               "scatterFromDeviation": true,
               "range": 5
             },
@@ -31121,7 +31123,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-8369551028035868148",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_L",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-8369551028035868148",
                   "range": 5
                 },
                 {
@@ -31136,7 +31139,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:1030607146994526835",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_R",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:1030607146994526835",
                   "range": 5
                 },
                 {
@@ -31219,7 +31223,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5660948738730564408",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_L_Ex",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5660948738730564408",
                   "range": 5
                 },
                 {
@@ -31234,7 +31239,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7796754289495685658",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_R_Ex",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7796754289495685658",
                   "range": 5
                 },
                 {
@@ -32081,7 +32087,8 @@
                 2
               ],
               "offsetY": 1,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-8369551028035868148",
+              "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_L",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-8369551028035868148",
               "range": 5
             },
             {
@@ -32096,7 +32103,8 @@
                 2
               ],
               "offsetY": 1,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:1030607146994526835",
+              "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_R",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:1030607146994526835",
               "range": 5
             },
             {
@@ -32143,7 +32151,8 @@
                 4
               ],
               "offsetY": 1,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7510586403075395801",
+              "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Large",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7510586403075395801",
               "range": 5
             },
             {
@@ -32180,7 +32189,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5660948738730564408",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_L_Ex",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5660948738730564408",
                   "range": 5
                 },
                 {
@@ -32195,7 +32205,8 @@
                     2
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7796754289495685658",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Small_R_Ex",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:7796754289495685658",
                   "range": 5
                 },
                 {
@@ -32242,7 +32253,8 @@
                     4
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-4070514049455194024",
+                  "bulletPrefab": "Bullet_11301_Skill_Main_WaterBlade_Large_Ex",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-4070514049455194024",
                   "range": 5
                 },
                 {
@@ -34267,7 +34279,8 @@
                 4
               ],
               "offsetY": 1,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5997238172268909949",
+              "bulletPrefab": "Bullet_113_B1_Skill_AzureSlash_S2",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:5997238172268909949",
               "range": 5
             }
           ]
@@ -34531,7 +34544,8 @@
                     2
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:3399110644481878305",
+                  "bulletPrefab": "Bullet_113_B2T3_Attack_3_Heavy",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:3399110644481878305",
                   "range": 5
                 },
                 {
@@ -34546,7 +34560,8 @@
                     3
                   ],
                   "offsetY": 1,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:3399110644481878305",
+                  "bulletPrefab": "Bullet_113_B2T3_Attack_3_Heavy",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:3399110644481878305",
                   "range": 5
                 }
               ]
@@ -34691,7 +34706,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34710,7 +34726,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34729,7 +34746,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34748,7 +34766,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34767,7 +34786,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34792,7 +34812,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -34807,7 +34828,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -34822,7 +34844,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -34837,7 +34860,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -34852,7 +34876,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -34867,7 +34892,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 }
               ]
@@ -34904,7 +34930,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34923,7 +34950,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34942,7 +34970,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34961,7 +34990,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -34980,7 +35010,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
+              "bulletPrefab": "Bullet_113_Ultra_Attack",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-6985663595209454268",
               "multipleShootStyle": "fromCenterToSide",
               "alignShoot": true,
               "alignShootDelay": 0.5,
@@ -35005,7 +35036,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35020,7 +35052,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35035,7 +35068,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35050,7 +35084,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35065,7 +35100,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35080,7 +35116,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35095,7 +35132,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 },
                 {
@@ -35110,7 +35148,8 @@
                     0.7
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+                  "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+                  "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
                   "range": 5
                 }
               ]
@@ -35512,7 +35551,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35527,7 +35567,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35542,7 +35583,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35557,7 +35599,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35572,7 +35615,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35587,7 +35631,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             }
           ]
@@ -35621,7 +35666,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35636,7 +35682,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35651,7 +35698,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35666,7 +35714,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35681,7 +35730,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35696,7 +35746,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35711,7 +35762,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             },
             {
@@ -35726,7 +35778,8 @@
                 0.7
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
+              "bulletPrefab": "Bullet_113_Ultra_Attack_Y6",
+              "bulletPrefabRef": "CAB-5d9ff994346dc8bc6d2f1133bb56dae1:-2407218376408967758",
               "range": 5
             }
           ]
@@ -46965,7 +47018,8 @@
               "width": 1,
               "length": 1,
               "rotation": -45,
-              "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
+              "bulletPrefab": "Bullet_118_FeiLian_P3P4",
+              "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
               "scatterDirectionOffset": 30,
               "range": 5,
               "triggerFateCardTheme": true
@@ -46977,7 +47031,8 @@
               "shape": "rectangle",
               "width": 1,
               "length": 1,
-              "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
+              "bulletPrefab": "Bullet_118_FeiLian_P3P4",
+              "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
               "scatterDirectionOffset": 30,
               "range": 5,
               "triggerFateCardTheme": true
@@ -46990,7 +47045,8 @@
               "width": 1,
               "length": 1,
               "rotation": 45,
-              "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
+              "bulletPrefab": "Bullet_118_FeiLian_P3P4",
+              "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-5837595843080948605",
               "scatterDirectionOffset": 30,
               "range": 5,
               "triggerFateCardTheme": true
@@ -47768,7 +47824,8 @@
                   "width": 1,
                   "length": 1,
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -47781,7 +47838,8 @@
                   "length": 1,
                   "offsetY": 1.5,
                   "rotation": 30,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -47794,7 +47852,8 @@
                   "length": 1,
                   "offsetY": 1.5,
                   "rotation": -30,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 }
@@ -48360,7 +48419,8 @@
                   ],
                   "offsetY": 1.5,
                   "rotation": 180,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -48377,7 +48437,8 @@
                   ],
                   "offsetY": 1.5,
                   "rotation": 120,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -48394,7 +48455,8 @@
                   ],
                   "offsetY": 1.5,
                   "rotation": 240,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 }
@@ -49425,7 +49487,8 @@
                     2
                   ],
                   "offsetY": 1.5,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -49442,7 +49505,8 @@
                   ],
                   "offsetY": 1.5,
                   "rotation": 30,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 },
@@ -49459,7 +49523,8 @@
                   ],
                   "offsetY": 1.5,
                   "rotation": 60,
-                  "bulletPrefabUnresolved": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
+                  "bulletPrefab": "Bullet_118_FeiLian_P21P22",
+                  "bulletPrefabRef": "CAB-3b06af586fa065c516e4c4ebe914c9fd:-3986483517568206605",
                   "scatterDirectionOffset": 45,
                   "triggerFateCardTheme": true
                 }
@@ -49731,7 +49796,8 @@
                 0.4
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:6955847208995886836",
+              "bulletPrefab": "Bullet_11901_Atk1",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:6955847208995886836",
               "multipleShootStyle": "fromSideToCenter",
               "scatterDirectionOffset": -5,
               "range": 5,
@@ -49749,7 +49815,8 @@
                 0.55
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:6955847208995886836",
+              "bulletPrefab": "Bullet_11901_Atk1",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:6955847208995886836",
               "multipleShootStyle": "fromSideToCenter",
               "scatterDirectionOffset": 5,
               "range": 5
@@ -49788,7 +49855,8 @@
                 0.4
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:4774312639492885343",
+              "bulletPrefab": "Bullet_11901_Atk2",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:4774312639492885343",
               "multipleShootStyle": "fromSideToCenter",
               "alignShoot": true,
               "range": 5,
@@ -49805,7 +49873,8 @@
                 0.55
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:4774312639492885343",
+              "bulletPrefab": "Bullet_11901_Atk2",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:4774312639492885343",
               "multipleShootStyle": "fromSideToCenter",
               "scatterDirectionOffset": 5,
               "alignShoot": true,
@@ -49846,7 +49915,8 @@
                 0.6
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
+              "bulletPrefab": "Bullet_11901_Atk3",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
               "multipleShootStyle": "fromSideToCenter",
               "scatterDirectionOffset": -8,
               "range": 5,
@@ -49864,7 +49934,8 @@
                 0.8
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
+              "bulletPrefab": "Bullet_11901_Atk3",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
               "multipleShootStyle": "fromSideToCenter",
               "range": 5
             },
@@ -49880,7 +49951,8 @@
                 0.6
               ],
               "offsetY": 1.5,
-              "bulletPrefabUnresolved": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
+              "bulletPrefab": "Bullet_11901_Atk3",
+              "bulletPrefabRef": "CAB-fc9375bb4b9fb81db2624d88ed95c365:-3594513287462776360",
               "multipleShootStyle": "fromSideToCenter",
               "scatterDirectionOffset": 8,
               "range": 5
@@ -71393,7 +71465,8 @@
               "type": "AreaEffect",
               "start": 0.170213,
               "end": 0.170213,
-              "areaEffectPrefabUnresolved": "CAB-725ad77d9e8760d22637767cd4568d08:-6734414701294824974",
+              "areaEffectPrefab": "AreaEffect_132_Attack_4",
+              "areaEffectPrefabRef": "CAB-725ad77d9e8760d22637767cd4568d08:-6734414701294824974",
               "distance": 3,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -72506,7 +72579,8 @@
               "type": "AreaEffect",
               "start": 0.147059,
               "end": 0.147059,
-              "areaEffectPrefabUnresolved": "CAB-725ad77d9e8760d22637767cd4568d08:-2586673838209352787",
+              "areaEffectPrefab": "AreaEffect_132_Main_S2_P02_AOE",
+              "areaEffectPrefabRef": "CAB-725ad77d9e8760d22637767cd4568d08:-2586673838209352787",
               "useOwnerDirection": true,
               "lockTarget": false,
               "triggerFateCardTheme": true
@@ -99298,7 +99372,8 @@
               "type": "AreaEffect",
               "start": 0.220588,
               "end": 0.220588,
-              "areaEffectPrefabUnresolved": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
+              "areaEffectPrefab": "AreaEffect_142_Ultra_XiYin",
+              "areaEffectPrefabRef": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
               "lockTarget": false
             },
             {
@@ -99338,7 +99413,8 @@
                   "type": "AreaEffect",
                   "start": 0.220588,
                   "end": 0.220588,
-                  "areaEffectPrefabUnresolved": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
+                  "areaEffectPrefab": "AreaEffect_142_Ultra_XiYin",
+                  "areaEffectPrefabRef": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
                   "lockTarget": false
                 },
                 {
@@ -99420,7 +99496,8 @@
               "type": "AreaEffect",
               "start": 0.053191,
               "end": 0.053191,
-              "areaEffectPrefabUnresolved": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
+              "areaEffectPrefab": "AreaEffect_142_Ultra_XiYin",
+              "areaEffectPrefabRef": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
               "lockTarget": false
             },
             {
@@ -99455,7 +99532,8 @@
                   "type": "AreaEffect",
                   "start": 0.053191,
                   "end": 0.053191,
-                  "areaEffectPrefabUnresolved": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
+                  "areaEffectPrefab": "AreaEffect_142_Ultra_XiYin",
+                  "areaEffectPrefabRef": "CAB-73716e83331bed9a36e2664e08e857a7:2318944869133662847",
                   "lockTarget": false
                 },
                 {
@@ -106153,7 +106231,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:6756200671323760475",
+              "areaEffectPrefab": "AreaEffect_14401_B1_Base",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:6756200671323760475",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -106190,7 +106269,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
+              "areaEffectPrefab": "AreaEffect_14401_B1_ZBack",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
               "distance": 2.5,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -107028,7 +107108,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:8478339358617908573",
+              "areaEffectPrefab": "AreaEffect_14401_B1_Strength",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:8478339358617908573",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -107053,7 +107134,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
+              "areaEffectPrefab": "AreaEffect_14401_B1_ZBack",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
               "distance": 2.5,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -107848,7 +107930,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:-8636205900506481967",
+              "areaEffectPrefab": "AreaEffect_14401_B1_StrengthP3",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:-8636205900506481967",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -107874,7 +107957,8 @@
               "type": "AreaEffect",
               "start": 0.052632,
               "end": 0.052632,
-              "areaEffectPrefabUnresolved": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
+              "areaEffectPrefab": "AreaEffect_14401_B1_ZBack",
+              "areaEffectPrefabRef": "CAB-f71725b06e26df053512e79fafb85d54:-7770939186939571426",
               "distance": 2.5,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -110725,7 +110809,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
+              "bulletPrefab": "Bullet_145_NrmAtk_1",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
               "range": 5
             },
             {
@@ -110741,7 +110826,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
+              "bulletPrefab": "Bullet_145_NrmAtk_1",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
               "range": 5
             },
             {
@@ -110757,7 +110843,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
+              "bulletPrefab": "Bullet_145_NrmAtk_1",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:7944934316067534426",
               "range": 5
             }
           ]
@@ -110796,7 +110883,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
+              "bulletPrefab": "Bullet_145_NrmAtk_2",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
               "range": 5
             },
             {
@@ -110812,7 +110900,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
+              "bulletPrefab": "Bullet_145_NrmAtk_2",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
               "range": 5
             },
             {
@@ -110828,7 +110917,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
+              "bulletPrefab": "Bullet_145_NrmAtk_2",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:6277222616995093163",
               "range": 5
             }
           ]
@@ -110877,7 +110967,8 @@
               ],
               "offsetY": 1,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110893,7 +110984,8 @@
               ],
               "offsetY": 2,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110909,7 +111001,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110921,7 +111014,8 @@
               "length": 1,
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110937,7 +111031,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110953,7 +111048,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110969,7 +111065,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -110985,7 +111082,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             },
             {
@@ -111001,7 +111099,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
+              "bulletPrefab": "Bullet_145_NrmAtk_3",
+              "bulletPrefabRef": "CAB-7332330712f565344f70f69316989d0e:3180677035077434120",
               "range": 5
             }
           ]
@@ -113889,7 +113988,8 @@
               "type": "AreaEffect",
               "start": 0.13125,
               "end": 0.13125,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-8084732306614669353",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_1",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-8084732306614669353",
               "lockTarget": false
             },
             {
@@ -113901,7 +114001,8 @@
               "type": "AreaEffect",
               "start": 0.75,
               "end": 0.75,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-4362554615904629084",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_2",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-4362554615904629084",
               "lockTarget": false
             },
             {
@@ -113933,35 +114034,40 @@
               "type": "AreaEffect",
               "start": 0.13125,
               "end": 0.13125,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.24375,
               "end": 0.24375,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.34375,
               "end": 0.34375,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.43125,
               "end": 0.43125,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.55625,
               "end": 0.55625,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             }
           ]
@@ -114279,7 +114385,8 @@
               "type": "AreaEffect",
               "start": 0,
               "end": 0,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-8084732306614669353",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_1",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-8084732306614669353",
               "lockTarget": false
             },
             {
@@ -114291,7 +114398,8 @@
               "type": "AreaEffect",
               "start": 0.722628,
               "end": 0.722628,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-4362554615904629084",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_2",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-4362554615904629084",
               "lockTarget": false
             },
             {
@@ -114328,35 +114436,40 @@
               "type": "AreaEffect",
               "start": 0.00365,
               "end": 0.00365,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.109489,
               "end": 0.109489,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.229927,
               "end": 0.229927,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.335766,
               "end": 0.335766,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             },
             {
               "type": "AreaEffect",
               "start": 0.489051,
               "end": 0.489051,
-              "areaEffectPrefabUnresolved": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
+              "areaEffectPrefab": "AreaEffect_147_Ultra_AOE_Hit",
+              "areaEffectPrefabRef": "CAB-91a58c3fe9286d18232ef5fd30482d35:-2933440682781786379",
               "lockTarget": false
             }
           ]
@@ -120384,7 +120497,8 @@
                   "type": "AreaEffect",
                   "start": 0.141667,
                   "end": 0.141667,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
+                  "areaEffectPrefab": "AreaEffect_150_Attack_02",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
                   "distance": 1.5,
                   "useOwnerDirection": true,
                   "lockTarget": false
@@ -120393,7 +120507,8 @@
                   "type": "AreaEffect",
                   "start": 0.141667,
                   "end": 0.141667,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
+                  "areaEffectPrefab": "AreaEffect_150_Attack_02",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
                   "distance": 1.5,
                   "rotationOffset": 72,
                   "useOwnerDirection": true,
@@ -120403,7 +120518,8 @@
                   "type": "AreaEffect",
                   "start": 0.141667,
                   "end": 0.141667,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
+                  "areaEffectPrefab": "AreaEffect_150_Attack_02",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
                   "distance": 1.5,
                   "rotationOffset": -72,
                   "useOwnerDirection": true,
@@ -120413,7 +120529,8 @@
                   "type": "AreaEffect",
                   "start": 0.141667,
                   "end": 0.141667,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
+                  "areaEffectPrefab": "AreaEffect_150_Attack_02",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
                   "distance": 1.5,
                   "rotationOffset": 144,
                   "useOwnerDirection": true,
@@ -120423,7 +120540,8 @@
                   "type": "AreaEffect",
                   "start": 0.141667,
                   "end": 0.141667,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
+                  "areaEffectPrefab": "AreaEffect_150_Attack_02",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8649508110470201915",
                   "distance": 1.5,
                   "rotationOffset": -144,
                   "useOwnerDirection": true,
@@ -121122,7 +121240,8 @@
               "type": "AreaEffect",
               "start": 0.246988,
               "end": 0.246988,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "distance": 4,
               "useOwnerDirection": true
             },
@@ -121130,7 +121249,8 @@
               "type": "AreaEffect",
               "start": 0.246988,
               "end": 0.246988,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "distance": 4,
               "rotationOffset": 30,
               "useOwnerDirection": true
@@ -121139,7 +121259,8 @@
               "type": "AreaEffect",
               "start": 0.246988,
               "end": 0.246988,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "distance": 4,
               "rotationOffset": -30,
               "useOwnerDirection": true
@@ -121376,7 +121497,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 30,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121385,7 +121507,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 90,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121394,7 +121517,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 150,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121403,7 +121527,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 210,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121412,7 +121537,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -121420,7 +121546,8 @@
               "type": "AreaEffect",
               "start": 0.35,
               "end": 0.35,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -121428,7 +121555,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "useOwnerDirection": true,
               "lockTarget": false
             },
@@ -121436,7 +121564,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 60,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121445,7 +121574,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 120,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121454,7 +121584,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 180,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121463,7 +121594,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 240,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121472,7 +121604,8 @@
               "type": "AreaEffect",
               "start": 0.457143,
               "end": 0.457143,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
+              "areaEffectPrefab": "AreaEffect_150_Attack_05",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4430105307986374663",
               "rotationOffset": 300,
               "useOwnerDirection": true,
               "lockTarget": false
@@ -121704,7 +121837,8 @@
                   "type": "AreaEffect",
                   "start": 0.864865,
                   "end": 0.864865,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-4494604067830287688",
+                  "areaEffectPrefab": "AreaEffect_150_Main_Skill_P06_Pull_Level1",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-4494604067830287688",
                   "distance": 6,
                   "useOwnerDirection": true,
                   "lockTarget": false
@@ -122010,7 +122144,8 @@
                   "type": "AreaEffect",
                   "start": 0.782609,
                   "end": 0.782609,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-3492958881206949022",
+                  "areaEffectPrefab": "AreaEffect_150_Main_Skill_P06_Pull_Level2",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-3492958881206949022",
                   "distance": 4,
                   "spawnOffset": 3,
                   "rotationOffset": 135,
@@ -122242,7 +122377,8 @@
                   "type": "AreaEffect",
                   "start": 0.6,
                   "end": 0.6,
-                  "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-3492958881206949022",
+                  "areaEffectPrefab": "AreaEffect_150_Main_Skill_P06_Pull_Level2",
+                  "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-3492958881206949022",
                   "distance": 2,
                   "spawnOffset": -3,
                   "rotationOffset": -135,
@@ -122619,7 +122755,8 @@
               "type": "AreaEffect",
               "start": 0.833333,
               "end": 0.833333,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:-7267685629650127050",
+              "areaEffectPrefab": "AreaEffect_150_Support_Skill_ChargeLight",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:-7267685629650127050",
               "distance": 3,
               "spawnOffset": 0.5,
               "useOwnerDirection": true,
@@ -122703,7 +122840,8 @@
               "type": "AreaEffect",
               "start": 0.46875,
               "end": 0.46875,
-              "areaEffectPrefabUnresolved": "CAB-2f687570cf2779159831caebd631688e:8638501358202879477",
+              "areaEffectPrefab": "AreaEffect_150_Support_Skill_P28_ChargeLight",
+              "areaEffectPrefabRef": "CAB-2f687570cf2779159831caebd631688e:8638501358202879477",
               "distance": 1,
               "spawnOffset": -0.2,
               "useOwnerDirection": true,
@@ -124767,7 +124905,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
+              "bulletPrefab": "Bullet_156_Atk_1",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
               "reduceAmmoCount": 1,
               "range": 5,
               "triggerFateCardTheme": true
@@ -124808,7 +124947,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
+              "bulletPrefab": "Bullet_156_Atk_1",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
               "reduceAmmoCount": 1,
               "range": 5,
               "triggerFateCardTheme": true
@@ -124851,7 +124991,8 @@
               "offsetY": 1.5,
               "rotation": -8,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
+              "bulletPrefab": "Bullet_156_Atk_1",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
               "reduceAmmoCount": 2,
               "range": 5,
               "triggerFateCardTheme": true
@@ -124869,7 +125010,8 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
+              "bulletPrefab": "Bullet_156_Atk_1",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
               "range": 5,
               "triggerFateCardTheme": true
             },
@@ -124887,7 +125029,8 @@
               "offsetY": 1.5,
               "rotation": 8,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
+              "bulletPrefab": "Bullet_156_Atk_1",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:5285622773208809998",
               "range": 5,
               "triggerFateCardTheme": true
             }
@@ -126185,7 +126328,8 @@
                   "offsetY": 1.9,
                   "rotation": 25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126203,7 +126347,8 @@
                   "offsetY": 1.9,
                   "rotation": 15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126221,7 +126366,8 @@
                   "offsetY": 1.9,
                   "rotation": 5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126239,7 +126385,8 @@
                   "offsetY": 1.9,
                   "rotation": -5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126257,7 +126404,8 @@
                   "offsetY": 1.9,
                   "rotation": -15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126275,7 +126423,8 @@
                   "offsetY": 1.9,
                   "rotation": -25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Penguin",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3853485089074561819",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 }
@@ -126305,7 +126454,8 @@
                   "offsetY": 1.9,
                   "rotation": 25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126323,7 +126473,8 @@
                   "offsetY": 1.9,
                   "rotation": 15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126341,7 +126492,8 @@
                   "offsetY": 1.9,
                   "rotation": 5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126359,7 +126511,8 @@
                   "offsetY": 1.9,
                   "rotation": -5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126377,7 +126530,8 @@
                   "offsetY": 1.9,
                   "rotation": -15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126395,7 +126549,8 @@
                   "offsetY": 1.9,
                   "rotation": -25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart_P28",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-2739739724320586409",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 }
@@ -126425,7 +126580,8 @@
                   "offsetY": 1.9,
                   "rotation": 25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126443,7 +126599,8 @@
                   "offsetY": 1.9,
                   "rotation": 15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126461,7 +126618,8 @@
                   "offsetY": 1.9,
                   "rotation": 5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126479,7 +126637,8 @@
                   "offsetY": 1.9,
                   "rotation": -5,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126497,7 +126656,8 @@
                   "offsetY": 1.9,
                   "rotation": -15,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 },
@@ -126515,7 +126675,8 @@
                   "offsetY": 1.9,
                   "rotation": -25,
                   "areaWithActorScale": false,
-                  "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
+                  "bulletPrefab": "Bullet_156_Sup_Skill_Shot_Heart",
+                  "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:7224797752859235083",
                   "scatterDirectionOffset": 30,
                   "shootInnerRadius": 1
                 }
@@ -126660,7 +126821,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -126678,7 +126840,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -126696,7 +126859,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -126714,7 +126878,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -126732,7 +126897,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -126750,7 +126916,8 @@
               ],
               "offsetY": 1.9,
               "areaWithActorScale": false,
-              "bulletPrefabUnresolved": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
+              "bulletPrefab": "Bullet_156_Atk_P4",
+              "bulletPrefabRef": "CAB-aa931619516c860723dff0e0363dde5e:-3181800490514050705",
               "scatterDirectionOffset": 30,
               "shootInnerRadius": 1,
               "triggerFateCardTheme": true
@@ -129713,8 +129880,7 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefab": "Bullet_15801_Summon_Attack_ToyLaru",
-              "bulletPrefabRef": "CAB-610379dd81d34dd7b5a58a66b8315bf2:319356477944453089",
+              "bulletPrefabUnresolved": "CAB-610379dd81d34dd7b5a58a66b8315bf2:319356477944453089",
               "range": 5,
               "triggerFateCardTheme": true
             }
@@ -129748,8 +129914,7 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefab": "Bullet_15801_Summon_Attack_ToyLaru",
-              "bulletPrefabRef": "CAB-610379dd81d34dd7b5a58a66b8315bf2:319356477944453089",
+              "bulletPrefabUnresolved": "CAB-610379dd81d34dd7b5a58a66b8315bf2:319356477944453089",
               "range": 5,
               "triggerFateCardTheme": true
             }
@@ -130380,7 +130545,8 @@
               "type": "AreaEffect",
               "start": 0.25,
               "end": 0.25,
-              "areaEffectPrefabUnresolved": "CAB-c42d5fd38f9d5c9cb2d22428231a5ee3:7206180122223987314",
+              "areaEffectPrefab": "AreaEffect_15801_Ultra_Skill",
+              "areaEffectPrefabRef": "CAB-c42d5fd38f9d5c9cb2d22428231a5ee3:7206180122223987314",
               "distance": -2,
               "useOwnerDirection": true,
               "lockTarget": false,
@@ -130931,8 +131097,7 @@
               ],
               "offsetY": 1.5,
               "areaWithActorScale": false,
-              "bulletPrefab": "Bullet_15801_Summon_Attack_ToyLaru_Support",
-              "bulletPrefabRef": "CAB-610379dd81d34dd7b5a58a66b8315bf2:-1246330478129447891",
+              "bulletPrefabUnresolved": "CAB-610379dd81d34dd7b5a58a66b8315bf2:-1246330478129447891",
               "range": 5,
               "triggerFateCardTheme": true
             }
@@ -130959,7 +131124,8 @@
               "type": "AreaEffect",
               "start": 0.25,
               "end": 0.25,
-              "areaEffectPrefabUnresolved": "CAB-c42d5fd38f9d5c9cb2d22428231a5ee3:-4795807439531438275",
+              "areaEffectPrefab": "AreaEffect_15801_Ultra_Skill_Support",
+              "areaEffectPrefabRef": "CAB-c42d5fd38f9d5c9cb2d22428231a5ee3:-4795807439531438275",
               "distance": -2,
               "useOwnerDirection": true,
               "lockTarget": false,
@@ -142133,7 +142299,8 @@
               "type": "AreaEffect",
               "start": 0.6,
               "end": 0.6,
-              "areaEffectPrefabUnresolved": "CAB-467a8cfd1a19e6628a4552bfcbce5746:-1283613126240231323",
+              "areaEffectPrefab": "AreaEffect_99701_Skill",
+              "areaEffectPrefabRef": "CAB-467a8cfd1a19e6628a4552bfcbce5746:-1283613126240231323",
               "useOwnerDirection": true,
               "lockTarget": false
             }
