@@ -123,6 +123,16 @@ jobs:
             echo "missing=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Check changed character bundles
+        id: hitBundles
+        run: |
+          if [ -n "$(ls diff_out/char_*.unity3d 2>/dev/null)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No changed character bundles"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Export changed bundles
         if: steps.check.outputs.changed == 'true' && inputs.fullImage != true
         run: node export.js diff_out
@@ -132,7 +142,7 @@ jobs:
         run: node export.js
 
       - name: Generate hit source data
-        if: steps.check.outputs.changed == 'true' && inputs.fullHitSource != true && steps.hitSource.outputs.missing != 'true'
+        if: steps.check.outputs.changed == 'true' && steps.hitBundles.outputs.changed == 'true' && inputs.fullHitSource != true && steps.hitSource.outputs.missing != 'true'
         run: node hitSource.js diff_out
 
       - name: Generate full hit source data
