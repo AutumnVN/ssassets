@@ -318,6 +318,23 @@
         "shape": "circle",
         "radius": 2,
         "pierce": true
+      },
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Skill_Sup_Buff",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:-3368142941096925012",
+        "speed": 20,
+        "lifetime": 3,
+        "acceleration": -5,
+        "shape": "circle",
+        "radius": 1,
+        "homing": {
+          "range": 20,
+          "rotateSpeed": 180,
+          "duration": 5
+        },
+        "pierce": true
       }
     ]
   },
@@ -1313,6 +1330,20 @@
   },
   "80117020": {
     "sources": [
+      {
+        "class": "AreaEffectEntity",
+        "snapshot": true,
+        "name": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
+        "ref": "CAB-2411ba1e0aadad81841c888436551db6:7573584561855068211",
+        "alias": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
+        "shape": "circle",
+        "radius": 5,
+        "duration": 8.3,
+        "hitDelay": 0.1,
+        "hitInterval": 3,
+        "hits": 3,
+        "triggers": []
+      },
       {
         "class": "AdventureTimeBomb",
         "snapshot": true,
@@ -2444,7 +2475,7 @@
         "ref": "CAB-037c67fcf2d4e256deefc46d2a987694:8824860762446153920",
         "alias": "AreaEffect_142_SkillSup_ZhuaJi_P21",
         "shape": "rectangle",
-        "width": 5,
+        "width": 3,
         "length": 10,
         "duration": 2,
         "hitDelay": 0,
@@ -2460,6 +2491,21 @@
         "alias": "AreaEffect_142_SkillSup_ZhuaJi",
         "shape": "rectangle",
         "width": 3,
+        "length": 10,
+        "duration": 2,
+        "hitDelay": 0,
+        "hitInterval": 0,
+        "hits": 1,
+        "triggers": []
+      },
+      {
+        "class": "AreaEffectEntity",
+        "snapshot": true,
+        "name": "AreaEffect_142_TD_ZhuaJi_Plus_P01",
+        "ref": "CAB-037c67fcf2d4e256deefc46d2a987694:-563933486811013253",
+        "alias": "AreaEffect_142_TD_ZhuaJi_Plus_P01",
+        "shape": "rectangle",
+        "width": 5,
         "length": 10,
         "duration": 2,
         "hitDelay": 0,
@@ -5625,7 +5671,7 @@
         "name": "Bullet_11501_Support_Skill_P26P21_Boom_Strengthen",
         "ref": "CAB-2daaa1f53633c24c4c84d83639f86ba1:5108684755914561019",
         "shape": "circle",
-        "radius": 1
+        "radius": 2
       }
     ]
   },
@@ -6001,22 +6047,6 @@
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:-8868805364611804605",
         "shape": "circle",
         "radius": 2
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1_Skill_Thunder_AoE_2",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-9055958644343317763",
-        "shape": "circle",
-        "radius": 2
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1_Skill_Thunder_AoE_1",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:1555226229799956453",
-        "shape": "circle",
-        "radius": 2
       }
     ]
   },
@@ -6039,14 +6069,6 @@
         "snapshot": true,
         "name": "Bullet_11701_B2P21P24_Skill_LargeBoom",
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:1838471339595568890",
-        "shape": "circle",
-        "duration": 10
-      },
-      {
-        "class": "AdventureTimeBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B2P21P24_Skill_LargeBoom",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-5337082437152960221",
         "shape": "circle",
         "duration": 10
       }
@@ -6271,22 +6293,6 @@
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:-325189401474191366",
         "shape": "circle",
         "radius": 1.5
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv2_2",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:6899269215470648165",
-        "shape": "circle",
-        "radius": 1.5
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv2_1",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-1354078672181773801",
-        "shape": "circle",
-        "radius": 1.5
       }
     ]
   },
@@ -6305,22 +6311,6 @@
         "snapshot": true,
         "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv3_2",
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:7716884154324639743",
-        "shape": "circle",
-        "radius": 2
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv3_1",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-7805201227951461607",
-        "shape": "circle",
-        "radius": 2
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv3_2",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-7536760439852435234",
         "shape": "circle",
         "radius": 2
       }
@@ -6343,22 +6333,6 @@
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:4662434143076880166",
         "shape": "circle",
         "radius": 2.5
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv4_1",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:-7963686322349024474",
-        "shape": "circle",
-        "radius": 2.5
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_B1P02_Skill_Thunder_AoE_Lv4_2",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:4640076060878049466",
-        "shape": "circle",
-        "radius": 2.5
       }
     ]
   },
@@ -6369,14 +6343,6 @@
         "snapshot": true,
         "name": "Bullet_11701_Main_Skill_Thunder_P05_AOE",
         "ref": "CAB-2411ba1e0aadad81841c888436551db6:2011421775009135947",
-        "shape": "circle",
-        "radius": 1
-      },
-      {
-        "class": "AdventureBomb",
-        "snapshot": true,
-        "name": "Bullet_11701_Main_Skill_Thunder_P05_AOE",
-        "ref": "CAB-06d38074eab65101b805c9551062bc35:7505563996699053738",
         "shape": "circle",
         "radius": 1
       }
@@ -6405,11 +6371,11 @@
       {
         "class": "AreaEffectEntity",
         "snapshot": true,
-        "name": "AreaEffect_117_B2P21P24_Skill_ElectricCircle_LargeBoom",
-        "ref": "CAB-2411ba1e0aadad81841c888436551db6:-809227368565438160",
-        "alias": "AreaEffect_117_B2P21P24_Skill_ElectricCircle_LargeBoom",
+        "name": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
+        "ref": "CAB-2411ba1e0aadad81841c888436551db6:7573584561855068211",
+        "alias": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
         "shape": "circle",
-        "radius": 7.5,
+        "radius": 5,
         "duration": 8.3,
         "hitDelay": 0.1,
         "hitInterval": 3,
@@ -6419,11 +6385,11 @@
       {
         "class": "AreaEffectEntity",
         "snapshot": true,
-        "name": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
-        "ref": "CAB-2411ba1e0aadad81841c888436551db6:7573584561855068211",
-        "alias": "AreaEffect_117_B2P24_Skill_ElectricCircle_Boom",
+        "name": "AreaEffect_117_B2P21P24_Skill_ElectricCircle_LargeBoom",
+        "ref": "CAB-2411ba1e0aadad81841c888436551db6:-809227368565438160",
+        "alias": "AreaEffect_117_B2P21P24_Skill_ElectricCircle_LargeBoom",
         "shape": "circle",
-        "radius": 5,
+        "radius": 7.5,
         "duration": 8.3,
         "hitDelay": 0.1,
         "hitInterval": 3,
@@ -7174,6 +7140,150 @@
         "duration": 3,
         "hitDelay": 0.12,
         "hitInterval": 4,
+        "hits": 1,
+        "triggers": []
+      }
+    ]
+  },
+  "121000001": {
+    "sources": [
+      {
+        "class": "AreaEffectEntity",
+        "snapshot": true,
+        "name": "AreaEffect_121_FireTag6_Hanabi",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:-8261923126544190413",
+        "alias": "AreaEffect_121_FireTag6_Hanabi",
+        "shape": "circle",
+        "radius": 2,
+        "duration": 2,
+        "hitDelay": 0,
+        "hitInterval": 2,
+        "hits": 1,
+        "triggers": []
+      }
+    ]
+  },
+  "121310101": {
+    "sources": [
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Skill_Main_Big_P01",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:-2421548836101806836",
+        "speed": 35,
+        "lifetime": 0.25,
+        "acceleration": -100,
+        "shape": "circle",
+        "radius": 1,
+        "pierce": true,
+        "splitCount": 2
+      }
+    ]
+  },
+  "121310102": {
+    "sources": [
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Skill_Main_P01",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:5968980120176013501",
+        "speed": 35,
+        "lifetime": 0.25,
+        "acceleration": -100,
+        "shape": "circle",
+        "radius": 1,
+        "pierce": true,
+        "splitCount": 2
+      }
+    ]
+  },
+  "121320001": {
+    "sources": [
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Skill_Sup",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:7873242457273797567",
+        "speed": 20,
+        "lifetime": 1,
+        "shape": "circle",
+        "radius": 0.4
+      }
+    ]
+  },
+  "121320101": {
+    "sources": [
+      {
+        "class": "AreaEffectEntity",
+        "snapshot": true,
+        "name": "AreaEffect_121_ExtraHit_P21",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:-5514026189040679337",
+        "alias": "AreaEffect_121_ExtraHit_P21",
+        "shape": "circle",
+        "radius": 0.1,
+        "duration": 0.1,
+        "hitDelay": 0,
+        "hitInterval": 0,
+        "hits": 1,
+        "triggers": []
+      },
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Skill_Sup_P21",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:-8267092145175361687",
+        "speed": 20,
+        "lifetime": 1,
+        "shape": "circle",
+        "radius": 0.4
+      }
+    ]
+  },
+  "121400001": {
+    "sources": [
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Ultra_Main_First",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:8275270287473137840",
+        "speed": 15,
+        "lifetime": 8,
+        "shape": "circle",
+        "radius": 4,
+        "pierce": true
+      }
+    ]
+  },
+  "121400002": {
+    "sources": [
+      {
+        "class": "AdventureBullet",
+        "snapshot": true,
+        "name": "Bullet_12101_Ultra_Main_Second",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:6201044738881416080",
+        "speed": 0.6,
+        "lifetime": 8,
+        "shape": "circle",
+        "radius": 6,
+        "pierce": true,
+        "splitCount": 4
+      }
+    ]
+  },
+  "121400004": {
+    "sources": [
+      {
+        "class": "AreaEffectEntity",
+        "snapshot": true,
+        "name": "AreaEffect_12101_Ultra",
+        "ref": "CAB-87f489ede182aed55ee6707653cfaea4:726733870459697133",
+        "alias": "AreaEffect_12101_Ultra",
+        "shape": "circle",
+        "radius": 7,
+        "height": 0,
+        "duration": 1,
+        "hitDelay": 0,
+        "hitInterval": 0,
         "hits": 1,
         "triggers": []
       }
