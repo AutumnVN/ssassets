@@ -1438,7 +1438,6 @@ static void WriteJson(string path, JsonObject root)
 {
     var options = new JsonSerializerOptions
     {
-        WriteIndented = true,
         Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
     };
 
