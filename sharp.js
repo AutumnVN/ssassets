@@ -137,7 +137,7 @@ for (const charId in data) {
 
             composites.push({ input: Buffer.from(svg), left: 0, top: 0 });
 
-            await sharp(baseBuf).composite(composites).png().toFile(outPath);
+            await sharp(baseBuf).composite(composites).webp({ quality: 90, alphaQuality: 100, effort: 6, smartSubsample: true }).toFile(outPath);
             console.log(`Assembled ${outPath}`);
         }
     }
