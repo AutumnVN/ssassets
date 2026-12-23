@@ -10,6 +10,13 @@ const TYPES = [
     { name: 'icon', bundles: /^icon-/ },
     { name: 'image', bundles: /^image-/ },
     { name: 'ui_activity', bundles: /^ui_activity/ },
+    {
+        name: 'ui_commonex',
+        bundles: /^ui_commonex\.unity3d$/,
+        assetType: 'sprite',
+        names: ['icon_common_rec_03', 'icon_common_rec_icon_02'],
+        container: 'assets/assetbundles/ui/commonex/template',
+    },
 ];
 
 const UNSTABLE = /_#\d+(\.[^.]+)$/;
@@ -36,22 +43,28 @@ try {
 
         console.log(`Exporting ${selected.length} ${type.name} bundle(s)`);
 
-        const res = spawnSync(
-            'dotnet',
-            ['./assetStudioMod/AssetStudioModCLI.dll', input, '-t', 'tex2d', '-o', output, '--image-format', 'webp'],
-            { stdio: 'inherit' },
-        );
+        const args = ['./assetStudioMod/AssetStudioModCLI.dll', input, '-t', type.assetType ?? 'tex2d', '-o', output, '--image-format', 'webp'];
+        if (type.names) args.push('--filter-by-name', type.names.join(','));
+        const res = spawnSync('dotnet', args, { stdio: 'inherit' });
         if (res.status !== 0) {
             console.error(`Export failed for ${type.name} (exit code ${res.status}, signal ${res.signal})`);
             process.exit(1);
         }
 
-        for (const container of CONTAINERS) {
-            const from = join(output, container, type.name);
+        if (type.container) {
+            const from = join(output, type.container);
             if (!existsSync(from)) continue;
-            const to = join(ROOT, container, type.name);
+            const to = join(ROOT, type.container);
             mkdirSync(dirname(to), { recursive: true });
             cpSync(from, to, { recursive: true, force: true });
+        } else {
+            for (const container of CONTAINERS) {
+                const from = join(output, container, type.name);
+                if (!existsSync(from)) continue;
+                const to = join(ROOT, container, type.name);
+                mkdirSync(dirname(to), { recursive: true });
+                cpSync(from, to, { recursive: true, force: true });
+            }
         }
     }
 } finally {
@@ -59,9 +72,12 @@ try {
 }
 
 for (const type of TYPES) {
-    for (const container of CONTAINERS) {
-        const dropped = dropUnstable(`${ROOT}/${container}/${type.name}`);
-        if (dropped) console.log(`Dropped ${dropped} duplicate id file(s) from ${ROOT}/${container}/${type.name}`);
+    const dirs = type.container
+        ? [`${ROOT}/${type.container}`]
+        : CONTAINERS.map((container) => `${ROOT}/${container}/${type.name}`);
+    for (const dir of dirs) {
+        const dropped = dropUnstable(dir);
+        if (dropped) console.log(`Dropped ${dropped} duplicate id file(s) from ${dir}`);
     }
 }
 
