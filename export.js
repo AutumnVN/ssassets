@@ -14,7 +14,8 @@ const TYPES = [
         name: 'ui_commonex',
         bundles: /^ui_commonex\.unity3d$/,
         assetType: 'sprite',
-        names: ['icon_common_rec_03', 'icon_common_rec_icon_02'],
+        names: ['^zs_', '^icon_'],
+        regex: true,
         container: 'assets/assetbundles/ui/commonex/template',
     },
 ];
@@ -44,7 +45,10 @@ try {
         console.log(`Exporting ${selected.length} ${type.name} bundle(s)`);
 
         const args = ['./assetStudioMod/AssetStudioModCLI.dll', input, '-t', type.assetType ?? 'tex2d', '-o', output, '--image-format', 'webp'];
-        if (type.names) args.push('--filter-by-name', type.names.join(','));
+        if (type.names) {
+            args.push('--filter-by-name', type.regex ? type.names.join('|') : type.names.join(','));
+            if (type.regex) args.push('--filter-with-regex');
+        }
         const res = spawnSync('dotnet', args, { stdio: 'inherit' });
         if (res.status !== 0) {
             console.error(`Export failed for ${type.name} (exit code ${res.status}, signal ${res.signal})`);
