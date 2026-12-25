@@ -12,7 +12,7 @@ using AssetStudio;
 const string HitSourceOutput = "./hitSource.json";
 const string ComboSourceOutput = "./comboSource.json";
 
-var bundlePattern = new Regex(@"^char_\d+(_(?:buff|breakout|combos|combosmonster|config|configs|fx|soldier|towerdefense|weapon|weaponmodel|weapons))?\.unity3d$", RegexOptions.Compiled);
+var bundlePattern = new Regex(@"^char_\d+(?:_(?:buff|breakout|combos.*|config|configs|fx|soldier|towerdefense|weapon|weaponmodel|weapons|weapons_monster))?\.unity3d$", RegexOptions.Compiled);
 var bulletClasses = new HashSet<string>(StringComparer.Ordinal)
 {
     "AdventureBullet",
@@ -20,11 +20,15 @@ var bulletClasses = new HashSet<string>(StringComparer.Ordinal)
     "AdventureProjectile",
     "AdventureTimeBomb",
     "AdventureBezierBullet",
+    "AdventureBezier3DBullet",
     "AdventureBrokenLineBullet",
     "AdventureLaser",
     "AdventureAreaLaser",
+    "AdventureFbxFollowBullet",
+    "AdventureLinerBullet",
     "AdventureVariableSizeBullet",
     "AdventureVerticalProjectile",
+    "LaserEntity",
 };
 var weaponClasses = new HashSet<string>(bulletClasses, StringComparer.Ordinal)
 {
@@ -39,11 +43,22 @@ var featureClasses = new HashSet<string>(StringComparer.Ordinal)
     "WeaponFeaturePenetratingActor",
     "WeaponFeaturePenetratingObstacle",
     "WeaponFeatureSplitWhenFinish",
+    "WeaponFeatureFinishTriggerArea",
+    "WeaponFeatureHitTriggerArea",
+    "WeaponFeatureCertainActorHitted",
+    "WeaponFeaturePull",
+    "WeaponFeatureReflectWhenHitObstacle",
+    "WeaponFeatureReflectWhenHitObstacleOrStop",
+    "WeaponFeatureSummonWhenFinish",
+    "WeaponFeatureIntermittentTriggerAreaEffect",
+    "WeaponFeatureBuffTrigger",
+    "WeaponComponent_FinishTriggerArea",
 };
 var shapes = new[] { "rectangle", "circle", "fan" };
 
 const double FixedScale = 4294967296.0;
 const long FixedStep = (long)(FixedScale / 30);
+const string LegacyAreaEffectTypeHash = "E4A8969D1D37724141D611150655638B";
 
 var mode = args.Length > 0 ? args[0] : "all";
 var source = args.Length > 1 ? args[1] : "./ResourceTool/output/Unpack/EN/win";
@@ -150,7 +165,7 @@ static Dictionary<int, List<HitSource>> ExtractAreaEffects(List<string> bundles,
                 if (className is not ("AreaEffectEntity" or "LineAreaWeaponEntity" or "SpikeweedEneity")
                     && !className.StartsWith("AreaEffect_AttackComponent", StringComparison.Ordinal)) continue;
 
-                var type = ReadCachedType(mb, typeTrees);
+                var type = ReadCachedType(mb, typeTrees, className);
 
                 if (type == null)
                 {
@@ -161,11 +176,10 @@ static Dictionary<int, List<HitSource>> ExtractAreaEffects(List<string> bundles,
 
                 if (className == "AreaEffectEntity")
                 {
-                    var copy = ReadBool(type, "copyBattleDataBeforeAttack");
-                    if (!copy.HasValue) continue;
+                    var copy = ReadBool(type, "copyBattleDataBeforeAttack") ?? false;
 
                     entities[GetGameObjectKey(mb)] = new Entity(
-                        copy.Value,
+                        copy,
                         ReadFloat(type, "duration") ?? 1,
                         ReadHitBox(type, shapes),
                         GetGameObjectName(mb, names),
@@ -365,15 +379,12 @@ static Dictionary<int, List<HitSource>> ExtractWeapons(List<string> bundles, Has
                     continue;
                 }
 
-                var type = ReadCachedType(mb, typeTrees);
+                var type = ReadCachedType(mb, typeTrees, className);
 
                 if (type == null)
                 {
-                    if (isWeapon)
-                    {
-                        unreadable.Add(className);
-                        deferred?.Add(bundle);
-                    }
+                    if (isWeapon) unreadable.Add(className);
+                    deferred?.Add(bundle);
                     continue;
                 }
 
@@ -823,6 +834,7 @@ static JsonObject? BuildComboGroup(
             var actionTag = ReadString(combo, "actionTag");
             if (!string.IsNullOrEmpty(actionTag)) entry["actionTag"] = actionTag;
             if (ReadInt(combo, "comboClipMode") == 1) entry["loop"] = true;
+            if (ReadBool(combo, "useExitTime") == true) entry["useExitTime"] = true;
 
             var chain = new JsonArray();
 
@@ -890,9 +902,21 @@ static JsonObject BuildComboClip(ComboClipAsset clip, SerializedFile? assetsFile
     AddNumber(result, "playSpeed", ReadFloat(type, "playSpeed"));
     AddNumber(result, "transitionIn", ReadFloat(type, "transitionIn"), true);
     AddNumber(result, "transitionOut", ReadFloat(type, "transitionOut"), true);
-    AddNumber(result, "skillTakeEffectNormalizedTime", ReadFloat(type, "skillTakeEffectNormalizedTime"));
-    AddNumber(result, "allowOtherSkillNormalizedTime", ReadFloat(type, "skillAllowOtherSkillExecuteNormalizedTime"));
-    AddNumber(result, "canExitNormalizedTime", ReadFloat(type, "canExitNormalizedTime"));
+    if (ReadBool(type, "sendSkillTakeEffect") == true)
+    {
+        result["sendSkillTakeEffect"] = true;
+        AddNumber(result, "skillTakeEffectNormalizedTime", ReadFloat(type, "skillTakeEffectNormalizedTime"), true);
+    }
+    if (ReadBool(type, "sendSkillAllowOtherSkillExecute") == true)
+    {
+        result["sendSkillAllowOtherSkillExecute"] = true;
+        AddNumber(result, "allowOtherSkillNormalizedTime", ReadFloat(type, "skillAllowOtherSkillExecuteNormalizedTime"), true);
+    }
+    if (ReadBool(type, "useExitTime") == true)
+    {
+        result["useExitTime"] = true;
+        AddNumber(result, "canExitNormalizedTime", ReadFloat(type, "canExitNormalizedTime"), true);
+    }
 
     var phaseRange = ReadVector2(type, "comboPhaseRange");
     if (phaseRange != null) result["comboPhaseRange"] = ToJson(phaseRange);
@@ -1017,11 +1041,21 @@ static JsonObject? BuildComboEvent(OrderedDictionary type, SerializedFile? asset
         result["end"] = range[1];
     }
 
-    if (eventType == 0) return result;
+    if (eventType == 0)
+    {
+        var customTag = ReadString(type, "tag");
+        if (!string.IsNullOrEmpty(customTag)) result["tag"] = customTag;
 
-    var isHit = eventType == 1;
-    var isShoot = eventType == 2;
+        var customName = ReadString(type, "name");
+        if (!string.IsNullOrEmpty(customName)) result["name"] = customName;
+
+        return result;
+    }
+
+    var hitDamageId = ReadInt(type, "hitDamageId");
     var isAreaEffect = eventType == 5;
+    var isHit = eventType == 1 || (isAreaEffect && hitDamageId is > 0);
+    var isShoot = eventType == 2;
 
     if (ReadBool(type, "playOnceInLoopMode") == true) result["playOnceInLoop"] = true;
 
@@ -1034,7 +1068,6 @@ static JsonObject? BuildComboEvent(OrderedDictionary type, SerializedFile? asset
 
     if (isHit)
     {
-        var hitDamageId = ReadInt(type, "hitDamageId");
         if (hitDamageId.HasValue && hitDamageId.Value > 0) result["hitDamageId"] = hitDamageId.Value;
 
         var hitFlags = ReadInt(type, "hitFlags");
@@ -1218,8 +1251,6 @@ static JsonObject? BuildComboEvent(OrderedDictionary type, SerializedFile? asset
         if (ReadBool(type, "useOwnerDirection") == true) result["useOwnerDirection"] = true;
         if (ReadBool(type, "lockTarget") == false) result["lockTarget"] = false;
     }
-
-    if (ReadBool(type, "triggerFateCardTheme") == true) result["triggerFateCardTheme"] = true;
 
     var buffIds = ReadIntArray(type, "buffIds");
     if (buffIds.Count > 0)
@@ -1511,9 +1542,17 @@ static HitSource ParseWeaponSource(string className, OrderedDictionary type, Has
         "AdventureWindBlade" => NonZero(Sum(ReadFloat(type, "searchTargetTime"), ReadFloat(type, "endStageTime"))),
         "AdventureTimeBomb" => NonZero(ReadFloat(type, "delayTime")),
         "AdventureBezierBullet" => NonZero(ReadFloat(type, "flyTime")),
+        "AdventureBezier3DBullet" => NonZero(ReadFloat(type, "flyTime")),
         "AdventureBrokenLineBullet" => NonZero(Sum(ReadFloat(type, "forwardLifeTime"), ReadFloat(type, "backwardLifeTime"), ReadFloat(type, "stopDuration"))),
         _ => null,
     };
+
+    if (className == "LaserEntity")
+    {
+        source.Shape = "rectangle";
+        source.Width = NonZero(ReadFloat(type, "width"));
+        source.Length = NonZero(ReadFloat(type, "maxLen"));
+    }
 
     if (className == "AdventureBomb") source.HitDelay = NonZero(ReadFloat(type, "delayExplosionTime"));
 
@@ -1744,7 +1783,7 @@ static void Release(AssetsManager manager)
     GC.Collect();
 }
 
-static OrderedDictionary? ReadCachedType(MonoBehaviour mb, Dictionary<string, TypeTree> typeTrees)
+static OrderedDictionary? ReadCachedType(MonoBehaviour mb, Dictionary<string, TypeTree> typeTrees, string? className = null)
 {
     var serializedType = mb.serializedType;
     var type = serializedType.m_Type;
@@ -1753,10 +1792,24 @@ static OrderedDictionary? ReadCachedType(MonoBehaviour mb, Dictionary<string, Ty
     if (type?.m_Nodes is { Count: > 0 })
     {
         typeTrees.TryAdd(hash, type);
+        if (className != null) typeTrees.TryAdd($"class:{className}", type);
+
+        if (className == "AreaEffectEntity")
+        {
+            var legacyNodes = type.m_Nodes.Where(node => node.m_Level != 1 || node.m_Name != "copyBattleDataBeforeAttack").ToList();
+            if (legacyNodes.Count != type.m_Nodes.Count)
+            {
+                typeTrees.TryAdd(LegacyAreaEffectTypeHash, new TypeTree { m_Nodes = legacyNodes, m_StringBuffer = type.m_StringBuffer });
+            }
+        }
+
         return ParseType(mb, null);
     }
 
-    if (!typeTrees.TryGetValue(hash, out var donor)) return null;
+    if (!typeTrees.TryGetValue(hash, out var donor))
+    {
+        if (className == null || !typeTrees.TryGetValue($"class:{className}", out donor)) return null;
+    }
 
     return ParseType(mb, donor);
 }
