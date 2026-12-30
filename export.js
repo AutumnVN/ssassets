@@ -14,7 +14,7 @@ const TYPES = [
         name: 'ui_commonex',
         bundles: /^ui_commonex\.unity3d$/,
         assetType: 'sprite',
-        names: ['^zs_', '^icon_', '^rare_character_skill_', '^db_common_element_skill_'],
+        names: ['^zs_', '^icon_', '^rare_', '^db_'],
         regex: true,
         container: 'assets/assetbundles/ui/commonex/template',
     },
